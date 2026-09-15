@@ -112,7 +112,8 @@ Settings and pairings stay in `~/Library/Application Support/PadRemote`, in case
 
 | What you see | What to do |
 |---|---|
-| *"PadRemote" is damaged and can't be opened* | The download was cut short. Download it again, and check it with `shasum` (see *Prefer the terminal?* above). |
+| *"PadRemote" Not Opened*, again, after deleting and reinstalling or updating | Expected: every new copy needs **Open Anyway** once more (step 2). [More →](https://github.com/padremote/padremote/blob/main/docs/user/troubleshooting.md#padremote-not-opened) |
+| *"PadRemote" is damaged and can't be opened* | The app no longer matches its signature, usually because a download didn't finish. Download it again and check it with `shasum` (see *Prefer the terminal?* above). |
 | Accessibility is on, but the cursor doesn't move | The grant belongs to an older build. Remove PadRemote from the list with **–** and grant it again. |
 | PadRemote quits right away | Another copy is already running. Often it's one built with `./install.sh`, in `~/Applications`. Keep one: `./install.sh --uninstall` removes the built copy. |
 | The phone says *this site can't be reached* | PadRemote isn't running (Cmd-Space → PadRemote), or the phone is on a different Wi-Fi. |

@@ -25,7 +25,7 @@ This build isn't **notarized** by Apple yet (Apple's malware check, which needs 
 > **"PadRemote" Not Opened**<br>
 > Apple could not verify "PadRemote" is free of malware that may harm your Mac or compromise your privacy.
 
-Click **Done** (not *Move to Trash*), then allow it once:
+Click **Done** (not *Move to Trash* or *Move to Bin*), then allow it:
 
 **macOS 15 Sequoia and later**
 
@@ -33,11 +33,13 @@ Click **Done** (not *Move to Trash*), then allow it once:
 2. Scroll down to **Security**: *"PadRemote" was blocked to protect your Mac.*
 3. Click **Open Anyway**, confirm with your password or Touch ID, then **Open Anyway** again.
 
+The button only appears for a short while after macOS blocked the app. If it isn't there, try opening PadRemote again, then come back.
+
 **macOS 13 Ventura and 14 Sonoma**
 
 In Applications, **Control-click PadRemote → Open**, then **Open** in the dialog.
 
-macOS remembers this. After the first time it opens like any other app.
+macOS remembers this for the copy you allowed, and from then on it opens like any other app. **Deleting PadRemote and dragging it in again, or downloading a new version, gives you a new copy, and macOS asks again.** Same steps, and Accessibility needs granting again too (see [Updating](#updating)).
 
 <details>
 <summary>Prefer the terminal?</summary>
